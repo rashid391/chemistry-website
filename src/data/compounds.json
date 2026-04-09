@@ -1,0 +1,985 @@
+[
+  {
+    "element": "H",
+    "compounds": [
+      {"name": "Water", "formula": "H2O", "description": "Essential for life, universal solvent", "uses": "Drinking, industrial processes, cleaning"},
+      {"name": "Hydrogen Peroxide", "formula": "H2O2", "description": "Strong oxidizing agent", "uses": "Disinfectant, bleaching, rocket propellant"},
+      {"name": "Ammonia", "formula": "NH3", "description": "Colorless gas with pungent odor", "uses": "Fertilizers, cleaning products, refrigeration"},
+      {"name": "Methane", "formula": "CH4", "description": "Simplest hydrocarbon", "uses": "Natural gas, fuel, chemical feedstock"},
+      {"name": "Hydrochloric Acid", "formula": "HCl", "description": "Strong corrosive acid", "uses": "Industrial chemical, laboratory reagent, pH control"}
+    ]
+  },
+  {
+    "element": "He",
+    "compounds": [
+      {"name": "Helium Hydride Ion", "formula": "HeH+", "description": "First known molecular ion in space", "uses": "Astrochemistry, plasma physics"},
+      {"name": "Helium-Neon Laser", "formula": "He-Ne", "description": "Gas mixture for laser medium", "uses": "Barcode scanners, laser pointers, scientific instruments"},
+      {"name": "Liquid Helium", "formula": "He(l)", "description": "Cryogenic liquid at -269°C", "uses": "Superconducting magnets, MRI machines, particle accelerators"}
+    ]
+  },
+  {
+    "element": "Li",
+    "compounds": [
+      {"name": "Lithium Carbonate", "formula": "Li2CO3", "description": "White crystalline compound", "uses": "Bipolar disorder medication, ceramics, glass"},
+      {"name": "Lithium Hydroxide", "formula": "LiOH", "description": "Strong base", "uses": "Batteries, lubricating greases, air purification"},
+      {"name": "Lithium Chloride", "formula": "LiCl", "description": "White ionic compound", "uses": "Chemical synthesis, air conditioning, dehumidification"},
+      {"name": "Lithium Nitrate", "formula": "LiNO3", "description": "Oxidizing agent", "uses": "Fertilizers, pyrotechnics, heat transfer"}
+    ]
+  },
+  {
+    "element": "Be",
+    "compounds": [
+      {"name": "Beryllium Oxide", "formula": "BeO", "description": "White refractory material", "uses": "Nuclear reactors, electronics, ceramics"},
+      {"name": "Beryllium Chloride", "formula": "BeCl2", "description": "White crystalline solid", "uses": "Chemical synthesis, laboratory reagent"},
+      {"name": "Beryllium Sulfate", "formula": "BeSO4", "description": "White crystalline compound", "uses": "Chemical industry, water treatment"}
+    ]
+  },
+  {
+    "element": "B",
+    "compounds": [
+      {"name": "Boric Acid", "formula": "H3BO3", "description": "Weak acid", "uses": "Antiseptics, insecticides, glass manufacturing"},
+      {"name": "Boron Carbide", "formula": "B4C", "description": "Extremely hard material", "uses": "Abrasives, armor, nozzles"},
+      {"name": "Sodium Borate", "formula": "Na2B4O7", "description": "White crystalline powder", "uses": "Detergents, cosmetics, glass"},
+      {"name": "Boron Trifluoride", "formula": "BF3", "description": "Colorless toxic gas", "uses": "Catalyst, semiconductor manufacturing"}
+    ]
+  },
+  {
+    "element": "C",
+    "compounds": [
+      {"name": "Carbon Dioxide", "formula": "CO2", "description": "Greenhouse gas", "uses": "Carbonated drinks, fire extinguishers, photosynthesis"},
+      {"name": "Methane", "formula": "CH4", "description": "Simplest hydrocarbon", "uses": "Natural gas, fuel, chemical feedstock"},
+      {"name": "Ethanol", "formula": "C2H5OH", "description": "Alcoholic beverage", "uses": "Beverages, fuel, solvent, antiseptic"},
+      {"name": "Glucose", "formula": "C6H12O6", "description": "Simple sugar", "uses": "Energy source, food industry, metabolism"},
+      {"name": "Carbon Monoxide", "formula": "CO", "description": "Toxic gas", "uses": "Chemical synthesis, reducing agent, fuel"}
+    ]
+  },
+  {
+    "element": "N",
+    "compounds": [
+      {"name": "Nitrogen Gas", "formula": "N2", "description": "Inert atmospheric gas", "uses": "Atmosphere, food preservation, industrial processes"},
+      {"name": "Ammonia", "formula": "NH3", "description": "Pungent gas", "uses": "Fertilizers, cleaning, refrigeration"},
+      {"name": "Nitric Acid", "formula": "HNO3", "description": "Strong corrosive acid", "uses": "Explosives, fertilizers, metal etching"},
+      {"name": "Urea", "formula": "NH2CONH2", "description": "Organic compound", "uses": "Fertilizers, cosmetics, protein synthesis"}
+    ]
+  },
+  {
+    "element": "O",
+    "compounds": [
+      {"name": "Water", "formula": "H2O", "description": "Essential for life", "uses": "Drinking, industrial processes, cleaning"},
+      {"name": "Ozone", "formula": "O3", "description": "Triatomic oxygen", "uses": "Water purification, UV protection, sterilization"},
+      {"name": "Carbon Dioxide", "formula": "CO2", "description": "Greenhouse gas", "uses": "Carbonated drinks, fire extinguishers"},
+      {"name": "Hydrogen Peroxide", "formula": "H2O2", "description": "Oxidizing agent", "uses": "Disinfectant, bleaching, rocket fuel"}
+    ]
+  },
+  {
+    "element": "F",
+    "compounds": [
+      {"name": "Hydrofluoric Acid", "formula": "HF", "description": "Highly corrosive acid", "uses": "Glass etching, semiconductor manufacturing"},
+      {"name": "Fluorite", "formula": "CaF2", "description": "Natural mineral", "uses": "Steel making, optics, toothpaste"},
+      {"name": "Uranium Hexafluoride", "formula": "UF6", "description": "Radioactive compound", "uses": "Nuclear fuel enrichment"},
+      {"name": "Teflon", "formula": "(C2F4)n", "description": "Synthetic polymer", "uses": "Non-stick cookware, industrial coatings"}
+    ]
+  },
+  {
+    "element": "Ne",
+    "compounds": [
+      {"name": "Neon Lighting", "formula": "Ne", "description": "Noble gas in tubes", "uses": "Advertising signs, high-voltage indicators"},
+      {"name": "Neon-Helium Laser", "formula": "Ne-He", "description": "Gas laser mixture", "uses": "Scientific instruments, medical devices"}
+    ]
+  },
+  {
+    "element": "Na",
+    "compounds": [
+      {"name": "Sodium Chloride", "formula": "NaCl", "description": "Table salt", "uses": "Food seasoning, water softening, de-icing"},
+      {"name": "Sodium Hydroxide", "formula": "NaOH", "description": "Strong base", "uses": "Soap making, paper production, drain cleaners"},
+      {"name": "Sodium Bicarbonate", "formula": "NaHCO3", "description": "Baking soda", "uses": "Baking, antacid, fire extinguisher"},
+      {"name": "Sodium Nitrate", "formula": "NaNO3", "description": "White crystalline solid", "uses": "Fertilizers, food preservation, pyrotechnics"}
+    ]
+  },
+  {
+    "element": "Mg",
+    "compounds": [
+      {"name": "Magnesium Oxide", "formula": "MgO", "description": "White solid", "uses": "Refractory material, antacids, insulation"},
+      {"name": "Magnesium Sulfate", "formula": "MgSO4", "description": "Epsom salt", "uses": "Medicine, agriculture, bath salts"},
+      {"name": "Magnesium Chloride", "formula": "MgCl2", "description": "White ionic compound", "uses": "Dust control, medicine, food additive"},
+      {"name": "Magnesium Hydroxide", "formula": "Mg(OH)2", "description": "White solid", "uses": "Antacids, fire retardant, wastewater treatment"}
+    ]
+  },
+  {
+    "element": "Al",
+    "compounds": [
+      {"name": "Aluminum Oxide", "formula": "Al2O3", "description": "White crystalline solid", "uses": "Abrasives, ceramics, aluminum production"},
+      {"name": "Aluminum Sulfate", "formula": "Al2(SO4)3", "description": "White crystalline solid", "uses": "Water purification, paper manufacturing"},
+      {"name": "Aluminum Chloride", "formula": "AlCl3", "description": "White solid", "uses": "Deodorants, petroleum refining, catalyst"},
+      {"name": "Aluminum Hydroxide", "formula": "Al(OH)3", "description": "White gelatinous solid", "uses": "Antacids, water purification, dye manufacturing"}
+    ]
+  },
+  {
+    "element": "Si",
+    "compounds": [
+      {"name": "Silicon Dioxide", "formula": "SiO2", "description": "Quartz, sand", "uses": "Glass making, concrete, electronics"},
+      {"name": "Silicon Carbide", "formula": "SiC", "description": "Extremely hard material", "uses": "Abrasives, semiconductors, armor"},
+      {"name": "Silicones", "formula": "(R2SiO)n", "description": "Synthetic polymers", "uses": "Sealants, medical implants, cookware"},
+      {"name": "Silane", "formula": "SiH4", "description": "Pyrophoric gas", "uses": "Semiconductor manufacturing, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "P",
+    "compounds": [
+      {"name": "Phosphoric Acid", "formula": "H3PO4", "description": "Weak acid", "uses": "Soft drinks, fertilizers, rust removal"},
+      {"name": "Phosphate Rock", "formula": "Ca3(PO4)2", "description": "Natural mineral", "uses": "Fertilizers, animal feed, food additives"},
+      {"name": "Phosphine", "formula": "PH3", "description": "Toxic gas", "uses": "Semiconductor doping, fumigant"},
+      {"name": "Tetraphosphorus Decaoxide", "formula": "P4O10", "description": "White solid", "uses": "Dehydrating agent, phosphoric acid production"}
+    ]
+  },
+  {
+    "element": "S",
+    "compounds": [
+      {"name": "Sulfuric Acid", "formula": "H2SO4", "description": "Strong corrosive acid", "uses": "Battery acid, fertilizer production, petroleum refining"},
+      {"name": "Sulfur Dioxide", "formula": "SO2", "description": "Toxic gas", "uses": "Preservative, bleaching agent, refrigeration"},
+      {"name": "Hydrogen Sulfide", "formula": "H2S", "description": "Rotten egg smell", "uses": "Chemical synthesis, sewer gas"},
+      {"name": "Sulfur Hexafluoride", "formula": "SF6", "description": "Greenhouse gas", "uses": "Electrical insulator, tracer gas"}
+    ]
+  },
+  {
+    "element": "Cl",
+    "compounds": [
+      {"name": "Sodium Chloride", "formula": "NaCl", "description": "Table salt", "uses": "Food seasoning, water softening, de-icing"},
+      {"name": "Hydrochloric Acid", "formula": "HCl", "description": "Strong acid", "uses": "Industrial chemical, laboratory reagent, pH control"},
+      {"name": "Chlorine Gas", "formula": "Cl2", "description": "Greenish-yellow gas", "uses": "Water purification, bleach, PVC production"},
+      {"name": "Calcium Chloride", "formula": "CaCl2", "description": "White solid", "uses": "De-icing, dust control, food additive"}
+    ]
+  },
+  {
+    "element": "Ar",
+    "compounds": [
+      {"name": "Argon Fluoride", "formula": "ArF", "description": "Excimer laser gas", "uses": "LASIK eye surgery, microlithography"},
+      {"name": "Argon-Ion Laser", "formula": "Ar+", "description": "Gas laser", "uses": "Scientific research, medical procedures"},
+      {"name": "Liquid Argon", "formula": "Ar(l)", "description": "Cryogenic liquid", "uses": "Particle detectors, superconducting magnets"}
+    ]
+  },
+  {
+    "element": "K",
+    "compounds": [
+      {"name": "Potassium Chloride", "formula": "KCl", "description": "White crystalline solid", "uses": "Fertilizers, medicine, food substitute"},
+      {"name": "Potassium Hydroxide", "formula": "KOH", "description": "Strong base", "uses": "Soap making, batteries, chemical synthesis"},
+      {"name": "Potassium Nitrate", "formula": "KNO3", "description": "White crystalline solid", "uses": "Fertilizers, gunpowder, food preservation"},
+      {"name": "Potassium Carbonate", "formula": "K2CO3", "description": "White solid", "uses": "Glass making, soap, fertilizers"}
+    ]
+  },
+  {
+    "element": "Ca",
+    "compounds": [
+      {"name": "Calcium Carbonate", "formula": "CaCO3", "description": "Limestone, marble", "uses": "Construction, cement, antacids"},
+      {"name": "Calcium Oxide", "formula": "CaO", "description": "Quicklime", "uses": "Steel making, cement, water treatment"},
+      {"name": "Calcium Sulfate", "formula": "CaSO4", "description": "Gypsum", "uses": "Plaster, construction, food additive"},
+      {"name": "Calcium Chloride", "formula": "CaCl2", "description": "White solid", "uses": "De-icing, dust control, food additive"}
+    ]
+  },
+  {
+    "element": "Sc",
+    "compounds": [
+      {"name": "Scandium Oxide", "formula": "Sc2O3", "description": "White solid", "uses": "High-intensity lamps, ceramics"},
+      {"name": "Scandium Chloride", "formula": "ScCl3", "description": "White crystalline solid", "uses": "Chemical synthesis, research"},
+      {"name": "Scandium Sulfate", "formula": "Sc2(SO4)3", "description": "White solid", "uses": "Chemical research, catalysts"}
+    ]
+  },
+  {
+    "element": "Ti",
+    "compounds": [
+      {"name": "Titanium Dioxide", "formula": "TiO2", "description": "White pigment", "uses": "Paint, sunscreen, cosmetics, paper"},
+      {"name": "Titanium Tetrachloride", "formula": "TiCl4", "description": "Colorless liquid", "uses": "Titanium production, smoke screens"},
+      {"name": "Titanium Carbide", "formula": "TiC", "description": "Extremely hard material", "uses": "Cutting tools, armor, aerospace"},
+      {"name": "Titanium Sulfate", "formula": "Ti(SO4)2", "description": "White solid", "uses": "Textile industry, paper manufacturing"}
+    ]
+  },
+  {
+    "element": "V",
+    "compounds": [
+      {"name": "Vanadium Pentoxide", "formula": "V2O5", "description": "Orange solid", "uses": "Sulfuric acid production, catalyst"},
+      {"name": "Vanadyl Sulfate", "formula": "VOSO4", "description": "Blue solid", "uses": "Chemical research, batteries"},
+      {"name": "Ammonium Metavanadate", "formula": "NH4VO3", "description": "Yellow solid", "uses": "Catalyst, laboratory reagent"},
+      {"name": "Sodium Metavanadate", "formula": "NaVO3", "description": "White solid", "uses": "Chemical synthesis, dyes"}
+    ]
+  },
+  {
+    "element": "Cr",
+    "compounds": [
+      {"name": "Chromium(VI) Oxide", "formula": "CrO3", "description": "Red solid", "uses": "Wood preservation, metal plating"},
+      {"name": "Potassium Dichromate", "formula": "K2Cr2O7", "description": "Orange solid", "uses": "Photography, cleaning, tanning"},
+      {"name": "Chromium(III) Oxide", "formula": "Cr2O3", "description": "Green solid", "uses": "Pigments, refractory material"},
+      {"name": "Chromic Acid", "formula": "H2CrO4", "description": "Strong oxidizing agent", "uses": "Metal cleaning, electroplating"}
+    ]
+  },
+  {
+    "element": "Mn",
+    "compounds": [
+      {"name": "Manganese Dioxide", "formula": "MnO2", "description": "Black solid", "uses": "Batteries, glass making, oxidizing agent"},
+      {"name": "Potassium Permanganate", "formula": "KMnO4", "description": "Purple solid", "uses": "Disinfectant, water treatment, analytical chemistry"},
+      {"name": "Manganous Sulfate", "formula": "MnSO4", "description": "Pink solid", "uses": "Fertilizers, animal feed, medicine"},
+      {"name": "Manganese Carbonyl", "formula": "Mn2(CO)10", "description": "Organometallic compound", "uses": "Chemical research, fuel additives"}
+    ]
+  },
+  {
+    "element": "Fe",
+    "compounds": [
+      {"name": "Iron(III) Oxide", "formula": "Fe2O3", "description": "Rust", "uses": "Pigments, magnetic materials, polishing"},
+      {"name": "Iron(II) Sulfate", "formula": "FeSO4", "description": "Green solid", "uses": "Iron supplements, water treatment"},
+      {"name": "Ferric Chloride", "formula": "FeCl3", "description": "Brown solid", "uses": "Water treatment, etching, medicine"},
+      {"name": "Iron Carbide", "formula": "Fe3C", "description": "Hard compound", "uses": "Steel production, cutting tools"}
+    ]
+  },
+  {
+    "element": "Co",
+    "compounds": [
+      {"name": "Cobalt(II) Oxide", "formula": "CoO", "description": "Black solid", "uses": "Pigments, batteries, catalysts"},
+      {"name": "Cobalt(III) Oxide", "formula": "Co2O3", "description": "Black solid", "uses": "Pigments, chemical synthesis"},
+      {"name": "Cobalt Chloride", "formula": "CoCl2", "description": "Blue solid", "uses": "Humidity indicators, vitamin B12 synthesis"},
+      {"name": "Cobalt Sulfate", "formula": "CoSO4", "description": "Red solid", "uses": "Electroplating, pigments, animal feed"}
+    ]
+  },
+  {
+    "element": "Ni",
+    "compounds": [
+      {"name": "Nickel(II) Oxide", "formula": "NiO", "description": "Green solid", "uses": "Ceramics, batteries, catalysts"},
+      {"name": "Nickel Sulfate", "formula": "NiSO4", "description": "Green solid", "uses": "Electroplating, batteries, chemical synthesis"},
+      {"name": "Nickel Chloride", "formula": "NiCl2", "description": "Green solid", "uses": "Electroplating, catalysts, laboratory reagent"},
+      {"name": "Nickel Carbonyl", "formula": "Ni(CO)4", "description": "Toxic gas", "uses": "Nickel purification, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "Cu",
+    "compounds": [
+      {"name": "Copper(II) Sulfate", "formula": "CuSO4", "description": "Blue solid", "uses": "Fungicides, electroplating, agriculture"},
+      {"name": "Copper(II) Oxide", "formula": "CuO", "description": "Black solid", "uses": "Ceramics, batteries, pigments"},
+      {"name": "Copper(I) Oxide", "formula": "Cu2O", "description": "Red solid", "uses": "Antifouling paints, fungicides"},
+      {"name": "Copper Chloride", "formula": "CuCl2", "description": "Green solid", "uses": "Fireworks, pigments, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "Zn",
+    "compounds": [
+      {"name": "Zinc Oxide", "formula": "ZnO", "description": "White solid", "uses": "Sunscreen, rubber, ceramics, ointments"},
+      {"name": "Zinc Sulfate", "formula": "ZnSO4", "description": "White solid", "uses": "Fertilizers, medicine, dietary supplements"},
+      {"name": "Zinc Chloride", "formula": "ZnCl2", "description": "White solid", "uses": "Soldering flux, deodorants, textile processing"},
+      {"name": "Zinc Carbonate", "formula": "ZnCO3", "description": "White solid", "uses": "Zinc production, cosmetics, rubber"}
+    ]
+  },
+  {
+    "element": "Ga",
+    "compounds": [
+      {"name": "Gallium Arsenide", "formula": "GaAs", "description": "Semiconductor", "uses": "Solar cells, LEDs, high-speed electronics"},
+      {"name": "Gallium Nitride", "formula": "GaN", "description": "Semiconductor", "uses": "LEDs, high-power electronics, lasers"},
+      {"name": "Gallium Trichloride", "formula": "GaCl3", "description": "White solid", "uses": "Semiconductor manufacturing, chemical synthesis"},
+      {"name": "Gallium Oxide", "formula": "Ga2O3", "description": "White solid", "uses": "Semiconductor devices, gas sensors"}
+    ]
+  },
+  {
+    "element": "Ge",
+    "compounds": [
+      {"name": "Germanium Dioxide", "formula": "GeO2", "description": "White solid", "uses": "Semiconductor manufacturing, optics"},
+      {"name": "Germanium Tetrachloride", "formula": "GeCl4", "description": "Colorless liquid", "uses": "Fiber optics, semiconductor production"},
+      {"name": "Germanium Hydride", "formula": "GeH4", "description": "Toxic gas", "uses": "Semiconductor manufacturing, chemical synthesis"},
+      {"name": "Germanium Selenide", "formula": "GeSe", "description": "Black solid", "uses": "Solar cells, infrared optics"}
+    ]
+  },
+  {
+    "element": "As",
+    "compounds": [
+      {"name": "Arsenic Trioxide", "formula": "As2O3", "description": "Highly toxic solid", "uses": "Wood preservative, pesticides, glass manufacturing"},
+      {"name": "Arsenic Pentoxide", "formula": "As2O5", "description": "White solid", "uses": "Oxidizing agent, glass manufacturing"},
+      {"name": "Arsenic Trisulfide", "formula": "As2S3", "description": "Yellow solid", "uses": "Pigments, fireworks, semiconductors"},
+      {"name": "Arsenic Acid", "formula": "H3AsO4", "description": "Weak acid", "uses": "Wood preservative, glass manufacturing"}
+    ]
+  },
+  {
+    "element": "Se",
+    "compounds": [
+      {"name": "Selenium Dioxide", "formula": "SeO2", "description": "White solid", "uses": "Glass manufacturing, photocopying, electronics"},
+      {"name": "Selenium Sulfide", "formula": "SeS2", "description": "Orange solid", "uses": "Anti-dandruff shampoo, fungicides"},
+      {"name": "Selenic Acid", "formula": "H2SeO4", "description": "Strong oxidizing agent", "uses": "Chemical synthesis, analytical chemistry"},
+      {"name": "Sodium Selenite", "formula": "Na2SeO3", "description": "White solid", "uses": "Nutritional supplement, glass manufacturing"}
+    ]
+  },
+  {
+    "element": "Br",
+    "compounds": [
+      {"name": "Hydrobromic Acid", "formula": "HBr", "description": "Strong acid", "uses": "Chemical synthesis, pharmaceuticals, photography"},
+      {"name": "Sodium Bromide", "formula": "NaBr", "description": "White solid", "uses": "Photography, medicine, oil drilling"},
+      {"name": "Bromine Water", "formula": "Br2(aq)", "description": "Orange solution", "uses": "Chemical analysis, disinfectant"},
+      {"name": "Bromine Pentafluoride", "formula": "BrF5", "description": "Reactive liquid", "uses": "Rocket propellant, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "Kr",
+    "compounds": [
+      {"name": "Krypton Fluoride", "formula": "KrF", "description": "Excimer laser gas", "uses": "Medical lasers, microlithography"},
+      {"name": "Krypton Difluoride", "formula": "KrF2", "description": "White solid", "uses": "Oxidizing agent, chemical synthesis"},
+      {"name": "Krypton Chloride", "formula": "KrCl", "description": "Excimer laser gas", "uses": "Scientific research, medical applications"}
+    ]
+  },
+  {
+    "element": "Rb",
+    "compounds": [
+      {"name": "Rubidium Chloride", "formula": "RbCl", "description": "White solid", "uses": "Chemical research, batteries, fireworks"},
+      {"name": "Rubidium Hydroxide", "formula": "RbOH", "description": "White solid", "uses": "Chemical synthesis, research"},
+      {"name": "Rubidium Carbonate", "formula": "Rb2CO3", "description": "White solid", "uses": "Glass manufacturing, chemical research"},
+      {"name": "Rubidium Nitrate", "formula": "RbNO3", "description": "White solid", "uses": "Fireworks, pyrotechnics, research"}
+    ]
+  },
+  {
+    "element": "Sr",
+    "compounds": [
+      {"name": "Strontium Carbonate", "formula": "SrCO3", "description": "White solid", "uses": "Ceramics, fireworks, glass manufacturing"},
+      {"name": "Strontium Nitrate", "formula": "Sr(NO3)2", "description": "White solid", "uses": "Fireworks, pyrotechnics, road flares"},
+      {"name": "Strontium Sulfate", "formula": "SrSO4", "description": "White solid", "uses": "Ceramics, pigments, medical imaging"},
+      {"name": "Strontium Oxide", "formula": "SrO", "description": "White solid", "uses": "Ceramics, glass manufacturing, cathode ray tubes"}
+    ]
+  },
+  {
+    "element": "Y",
+    "compounds": [
+      {"name": "Yttrium Oxide", "formula": "Y2O3", "description": "White solid", "uses": "Phosphors, ceramics, lasers"},
+      {"name": "Yttrium Iron Garnet", "formula": "Y3Fe5O12", "description": "Magnetic material", "uses": "Microwave filters, data storage"},
+      {"name": "Yttrium Aluminum Garnet", "formula": "Y3Al5O12", "description": "Synthetic gemstone", "uses": "Lasers, jewelry, optical components"},
+      {"name": "Yttrium Chloride", "formula": "YCl3", "description": "White solid", "uses": "Chemical synthesis, research"}
+    ]
+  },
+  {
+    "element": "Zr",
+    "compounds": [
+      {"name": "Zirconium Dioxide", "formula": "ZrO2", "description": "White ceramic", "uses": "Ceramic knives, thermal barrier coatings, fuel cells"},
+      {"name": "Zirconium Tetrachloride", "formula": "ZrCl4", "description": "White solid", "uses": "Zirconium production, catalysts, water repellent"},
+      {"name": "Zirconium Silicate", "formula": "ZrSiO4", "description": "Zircon mineral", "uses": "Gemstones, ceramics, refractory materials"},
+      {"name": "Zirconium Nitrate", "formula": "Zr(NO3)4", "description": "White solid", "uses": "Catalysts, chemical synthesis, nuclear industry"}
+    ]
+  },
+  {
+    "element": "Nb",
+    "compounds": [
+      {"name": "Niobium Pentoxide", "formula": "Nb2O5", "description": "White solid", "uses": "Capacitors, optical glass, superconducting materials"},
+      {"name": "Niobium Carbide", "formula": "NbC", "description": "Extremely hard material", "uses": "Cutting tools, rocket nozzles, wear-resistant coatings"},
+      {"name": "Niobium Chloride", "formula": "NbCl5", "description": "Yellow solid", "uses": "Chemical synthesis, catalysts"},
+      {"name": "Lithium Niobate", "formula": "LiNbO3", "description": "Nonlinear optical material", "uses": "Laser technology, optical modulators"}
+    ]
+  },
+  {
+    "element": "Mo",
+    "compounds": [
+      {"name": "Molybdenum Disulfide", "formula": "MoS2", "description": "Lubricating solid", "uses": "Lubricants, catalysts, batteries"},
+      {"name": "Molybdenum Trioxide", "formula": "MoO3", "description": "White solid", "uses": "Catalysts, pigments, steel alloys"},
+      {"name": "Ammonium Molybdate", "formula": "(NH4)2MoO4", "description": "White solid", "uses": "Fertilizers, corrosion inhibitors, analytical chemistry"},
+      {"name": "Molybdenum Hexacarbonyl", "formula": "Mo(CO)6", "description": "Organometallic compound", "uses": "Chemical research, catalyst preparation"}
+    ]
+  },
+  {
+    "element": "Tc",
+    "compounds": [
+      {"name": "Technetium-99m", "formula": "99mTc", "description": "Radioactive isotope", "uses": "Medical imaging, nuclear medicine"},
+      {"name": "Pertechnetate", "formula": "TcO4-", "description": "Anion", "uses": "Nuclear medicine, radiopharmaceuticals"},
+      {"name": "Technetium Hexafluoride", "formula": "TcF6", "description": "Radioactive gas", "uses": "Nuclear research, tracer studies"}
+    ]
+  },
+  {
+    "element": "Ru",
+    "compounds": [
+      {"name": "Ruthenium Dioxide", "formula": "RuO2", "description": "Black solid", "uses": "Electrochemical capacitors, catalysts"},
+      {"name": "Ruthenium Trichloride", "formula": "RuCl3", "description": "Brown solid", "uses": "Catalysts, electroplating, chemical synthesis"},
+      {"name": "Ruthenium Tetroxide", "formula": "RuO4", "description": "Volatile yellow solid", "uses": "Chemical analysis, oxidation reactions"},
+      {"name": "Ruthenium Carbonyl", "formula": "Ru3(CO)12", "description": "Organometallic compound", "uses": "Catalyst preparation, chemical research"}
+    ]
+  },
+  {
+    "element": "Rh",
+    "compounds": [
+      {"name": "Rhodium(III) Chloride", "formula": "RhCl3", "description": "Red solid", "uses": "Catalysts, plating, chemical synthesis"},
+      {"name": "Rhodium Carbonyl", "formula": "Rh4(CO)12", "description": "Organometallic compound", "uses": "Catalyst preparation, chemical research"},
+      {"name": "Rhodium Nitrate", "formula": "Rh(NO3)3", "description": "Red solid", "uses": "Catalysts, chemical synthesis"},
+      {"name": "Rhodium Oxide", "formula": "Rh2O3", "description": "Black solid", "uses": "Catalysts, glass coloring"}
+    ]
+  },
+  {
+    "element": "Pd",
+    "compounds": [
+      {"name": "Palladium(II) Chloride", "formula": "PdCl2", "description": "Brown solid", "uses": "Catalysts, plating, chemical synthesis"},
+      {"name": "Palladium Carbonyl", "formula": "Pd(CO)4", "description": "Organometallic compound", "uses": "Catalyst preparation, chemical research"},
+      {"name": "Palladium Nitrate", "formula": "Pd(NO3)2", "description": "Brown solid", "uses": "Catalysts, electroplating"},
+      {"name": "Palladium Oxide", "formula": "PdO", "description": "Black solid", "uses": "Catalysts, electronics"}
+    ]
+  },
+  {
+    "element": "Ag",
+    "compounds": [
+      {"name": "Silver Nitrate", "formula": "AgNO3", "description": "White crystalline solid", "uses": "Photography, medicine, antiseptics"},
+      {"name": "Silver Chloride", "formula": "AgCl", "description": "White solid", "uses": "Photography, electroplating, medicine"},
+      {"name": "Silver Oxide", "formula": "Ag2O", "description": "Black solid", "uses": "Batteries, polishing, antimicrobial coatings"},
+      {"name": "Silver Sulfide", "formula": "Ag2S", "description": "Black solid", "uses": "Photography, jewelry, semiconductors"}
+    ]
+  },
+  {
+    "element": "Cd",
+    "compounds": [
+      {"name": "Cadmium Sulfide", "formula": "CdS", "description": "Yellow solid", "uses": "Solar cells, pigments, photodetectors"},
+      {"name": "Cadmium Telluride", "formula": "CdTe", "description": "Black solid", "uses": "Solar cells, infrared detectors, radiation detectors"},
+      {"name": "Cadmium Chloride", "formula": "CdCl2", "description": "White solid", "uses": "Electroplating, photography, pigments"},
+      {"name": "Cadmium Oxide", "formula": "CdO", "description": "Brown solid", "uses": "Batteries, ceramics, electroplating"}
+    ]
+  },
+  {
+    "element": "In",
+    "compounds": [
+      {"name": "Indium Tin Oxide", "formula": "ITO", "description": "Transparent conductor", "uses": "Touch screens, LCD displays, solar cells"},
+      {"name": "Indium Phosphide", "formula": "InP", "description": "Semiconductor", "uses": "High-speed electronics, optoelectronics, solar cells"},
+      {"name": "Indium Chloride", "formula": "InCl3", "description": "White solid", "uses": "Semiconductor manufacturing, chemical synthesis"},
+      {"name": "Indium Antimonide", "formula": "InSb", "description": "Semiconductor", "uses": "Infrared detectors, high-speed electronics"}
+    ]
+  },
+  {
+    "element": "Sn",
+    "compounds": [
+      {"name": "Tin(II) Oxide", "formula": "SnO", "description": "Black solid", "uses": "Ceramics, glass, catalysts"},
+      {"name": "Tin(IV) Oxide", "formula": "SnO2", "description": "White solid", "uses": "Ceramics, glass, gas sensors, electrodes"},
+      {"name": "Tin Chloride", "formula": "SnCl2", "description": "White solid", "uses": "Electroplating, reducing agent, chemical synthesis"},
+      {"name": "Organotin Compounds", "formula": "R4Sn", "description": "Organic tin compounds", "uses": "PVC stabilizers, antifouling paints, catalysts"}
+    ]
+  },
+  {
+    "element": "Sb",
+    "compounds": [
+      {"name": "Antimony Trioxide", "formula": "Sb2O3", "description": "White solid", "uses": "Flame retardants, ceramics, glass"},
+      {"name": "Antimony Pentoxide", "formula": "Sb2O5", "description": "Yellow solid", "uses": "Flame retardants, oxidizing agent"},
+      {"name": "Antimony Trichloride", "formula": "SbCl3", "description": "White solid", "uses": "Flame retardants, chemical synthesis, catalysts"},
+      {"name": "Antimony Potassium Tartrate", "formula": "KSbC4H4O6", "description": "White solid", "uses": "Medicine (emetic), textile industry"}
+    ]
+  },
+  {
+    "element": "Te",
+    "compounds": [
+      {"name": "Tellurium Dioxide", "formula": "TeO2", "description": "White solid", "uses": "Optical materials, catalysts, rubber vulcanization"},
+      {"name": "Cadmium Telluride", "formula": "CdTe", "description": "Black solid", "uses": "Solar cells, infrared detectors, radiation detectors"},
+      {"name": "Tellurium Hexafluoride", "formula": "TeF6", "description": "Colorless gas", "uses": "Chemical synthesis, electrical insulation"},
+      {"name": "Tellurium Tetrachloride", "formula": "TeCl4", "description": "Yellow solid", "uses": "Chemical synthesis, catalysts"}
+    ]
+  },
+  {
+    "element": "I",
+    "compounds": [
+      {"name": "Potassium Iodide", "formula": "KI", "description": "White solid", "uses": "Medicine, photography, nutritional supplement"},
+      {"name": "Iodine Tincture", "formula": "I2(aq)", "description": "Antiseptic solution", "uses": "Medicine, wound disinfection, water purification"},
+      {"name": "Silver Iodide", "formula": "AgI", "description": "Yellow solid", "uses": "Photography, cloud seeding, medicine"},
+      {"name": "Iodine Pentafluoride", "formula": "IF5", "description": "Colorless liquid", "uses": "Chemical synthesis, fluorination reactions"}
+    ]
+  },
+  {
+    "element": "Xe",
+    "compounds": [
+      {"name": "Xenon Hexafluoroplatinate", "formula": "XePtF6", "description": "First noble gas compound", "uses": "Chemical research, noble gas chemistry"},
+      {"name": "Xenon Difluoride", "formula": "XeF2", "description": "White solid", "uses": "Oxidizing agent, chemical synthesis"},
+      {"name": "Xenon Tetrafluoride", "formula": "XeF4", "description": "White solid", "uses": "Oxidizing agent, chemical synthesis"},
+      {"name": "Xenon Hexafluoride", "formula": "XeF6", "description": "White solid", "uses": "Oxidizing agent, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "Cs",
+    "compounds": [
+      {"name": "Cesium Chloride", "formula": "CsCl", "description": "White solid", "uses": "Medical imaging, chemical research, density gradient media"},
+      {"name": "Cesium Hydroxide", "formula": "CsOH", "description": "White solid", "uses": "Chemical synthesis, research"},
+      {"name": "Cesium Carbonate", "formula": "Cs2CO3", "description": "White solid", "uses": "Glass manufacturing, chemical research"},
+      {"name": "Cesium Nitrate", "formula": "CsNO3", "description": "White solid", "uses": "Pyrotechnics, chemical research"}
+    ]
+  },
+  {
+    "element": "Ba",
+    "compounds": [
+      {"name": "Barium Sulfate", "formula": "BaSO4", "description": "White solid", "uses": "Medical imaging, paints, drilling fluids"},
+      {"name": "Barium Carbonate", "formula": "BaCO3", "description": "White solid", "uses": "Ceramics, glass, rat poison"},
+      {"name": "Barium Chloride", "formula": "BaCl2", "description": "White solid", "uses": "Chemical synthesis, water treatment, fireworks"},
+      {"name": "Barium Oxide", "formula": "BaO", "description": "White solid", "uses": "Glass manufacturing, cathode ray tubes, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "La",
+    "compounds": [
+      {"name": "Lanthanum Oxide", "formula": "La2O3", "description": "White solid", "uses": "Catalysts, optical glass, ceramics"},
+      {"name": "Lanthanum Chloride", "formula": "LaCl3", "description": "White solid", "uses": "Catalysts, chemical synthesis, water treatment"},
+      {"name": "Lanthanum Fluoride", "formula": "LaF3", "description": "White solid", "uses": "Optical materials, fluoride production"},
+      {"name": "Lanthanum Aluminate", "formula": "LaAlO3", "description": "White solid", "uses": "Catalysts, ceramics, optical materials"}
+    ]
+  },
+  {
+    "element": "Ce",
+    "compounds": [
+      {"name": "Cerium Oxide", "formula": "CeO2", "description": "Yellow solid", "uses": "Polishing compounds, catalysts, glass polishing"},
+      {"name": "Cerium Chloride", "formula": "CeCl3", "description": "White solid", "uses": "Catalysts, chemical synthesis, water treatment"},
+      {"name": "Cerium Nitrate", "formula": "Ce(NO3)3", "description": "White solid", "uses": "Catalysts, chemical synthesis, glass manufacturing"},
+      {"name": "Cerium Sulfate", "formula": "Ce2(SO4)3", "description": "White solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Pr",
+    "compounds": [
+      {"name": "Praseodymium Oxide", "formula": "Pr6O11", "description": "Black solid", "uses": "Catalysts, ceramics, pigments"},
+      {"name": "Praseodymium Chloride", "formula": "PrCl3", "description": "Green solid", "uses": "Catalysts, chemical synthesis, lasers"},
+      {"name": "Praseodymium Nitrate", "formula": "Pr(NO3)3", "description": "Green solid", "uses": "Catalysts, chemical synthesis"},
+      {"name": "Praseodymium Fluoride", "formula": "PrF3", "description": "Green solid", "uses": "Optical materials, lasers"}
+    ]
+  },
+  {
+    "element": "Nd",
+    "compounds": [
+      {"name": "Neodymium Oxide", "formula": "Nd2O3", "description": "Blue solid", "uses": "Lasers, magnets, glass coloring"},
+      {"name": "Neodymium Chloride", "formula": "NdCl3", "description": "Purple solid", "uses": "Lasers, catalysts, chemical synthesis"},
+      {"name": "Neodymium Magnets", "formula": "Nd2Fe14B", "description": "Strong permanent magnets", "uses": "Motors, headphones, hard drives"},
+      {"name": "Neodymium Nitrate", "formula": "Nd(NO3)3", "description": "Purple solid", "uses": "Catalysts, chemical synthesis, lasers"}
+    ]
+  },
+  {
+    "element": "Pm",
+    "compounds": [
+      {"name": "Promethium Oxide", "formula": "Pm2O3", "description": "Radioactive solid", "uses": "Nuclear batteries, research"},
+      {"name": "Promethium Chloride", "formula": "PmCl3", "description": "Radioactive solid", "uses": "Nuclear research, luminous paint"},
+      {"name": "Promethium-147", "formula": "147Pm", "description": "Radioactive isotope", "uses": "Nuclear batteries, thickness gauges"}
+    ]
+  },
+  {
+    "element": "Sm",
+    "compounds": [
+      {"name": "Samarium Cobalt Magnets", "formula": "SmCo5", "description": "Strong permanent magnets", "uses": "Motors, headphones, magnetic sensors"},
+      {"name": "Samarium Oxide", "formula": "Sm2O3", "description": "White solid", "uses": "Catalysts, optical materials, ceramics"},
+      {"name": "Samarium Chloride", "formula": "SmCl3", "description": "Yellow solid", "uses": "Catalysts, chemical synthesis, lasers"},
+      {"name": "Samarium Nitrate", "formula": "Sm(NO3)3", "description": "White solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Eu",
+    "compounds": [
+      {"name": "Europium Oxide", "formula": "Eu2O3", "description": "White solid", "uses": "Red phosphors, TV screens, fluorescent lamps"},
+      {"name": "Europium Chloride", "formula": "EuCl3", "description": "Yellow solid", "uses": "Red phosphors, lasers, chemical synthesis"},
+      {"name": "Europium Doped Yttrium Oxide", "formula": "Y2O3:Eu", "description": "Red phosphor", "uses": "TV screens, fluorescent lighting, LEDs"},
+      {"name": "Europium Nitrate", "formula": "Eu(NO3)3", "description": "White solid", "uses": "Phosphors, chemical research"}
+    ]
+  },
+  {
+    "element": "Gd",
+    "compounds": [
+      {"name": "Gadolinium Oxide", "formula": "Gd2O3", "description": "White solid", "uses": "MRI contrast agents, phosphors, ceramics"},
+      {"name": "Gadolinium Chloride", "formula": "GdCl3", "description": "White solid", "uses": "MRI contrast agents, chemical synthesis"},
+      {"name": "Gadolinium DTPA", "formula": "Gd(DTPA)", "description": "MRI contrast agent", "uses": "Medical imaging, diagnostic radiology"},
+      {"name": "Gadolinium Nitrate", "formula": "Gd(NO3)3", "description": "White solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Tb",
+    "compounds": [
+      {"name": "Terbium Oxide", "formula": "Tb4O7", "description": "Brown solid", "uses": "Green phosphors, fluorescent lamps, LEDs"},
+      {"name": "Terbium Chloride", "formula": "TbCl3", "description": "White solid", "uses": "Green phosphors, lasers, chemical synthesis"},
+      {"name": "Terbium Doped Phosphors", "formula": "Tb:YAG", "description": "Green phosphor", "uses": "LED lighting, displays, lasers"},
+      {"name": "Terbium Nitrate", "formula": "Tb(NO3)3", "description": "White solid", "uses": "Phosphors, chemical research"}
+    ]
+  },
+  {
+    "element": "Dy",
+    "compounds": [
+      {"name": "Dysprosium Oxide", "formula": "Dy2O3", "description": "White solid", "uses": "Lasers, magnets, nuclear control rods"},
+      {"name": "Dysprosium Chloride", "formula": "DyCl3", "description": "Yellow solid", "uses": "Lasers, chemical synthesis, catalysts"},
+      {"name": "Dysprosium Iron Garnet", "formula": "Dy3Fe5O12", "description": "Magnetic material", "uses": "Data storage, microwave devices"},
+      {"name": "Dysprosium Nitrate", "formula": "Dy(NO3)3", "description": "White solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Ho",
+    "compounds": [
+      {"name": "Holmium Oxide", "formula": "Ho2O3", "description": "White solid", "uses": "Lasers, magnetic materials, catalysts"},
+      {"name": "Holmium Chloride", "formula": "HoCl3", "description": "Yellow solid", "uses": "Lasers, chemical synthesis, research"},
+      {"name": "Holmium Iron Garnet", "formula": "Ho3Fe5O12", "description": "Magnetic material", "uses": "Data storage, bubble memory"},
+      {"name": "Holmium Nitrate", "formula": "Ho(NO3)3", "description": "White solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Er",
+    "compounds": [
+      {"name": "Erbium Oxide", "formula": "Er2O3", "description": "Pink solid", "uses": "Lasers, optical amplifiers, ceramics"},
+      {"name": "Erbium Chloride", "formula": "ErCl3", "description": "Pink solid", "uses": "Lasers, chemical synthesis, catalysts"},
+      {"name": "Erbium Doped Fiber Amplifier", "formula": "Er:SiO2", "description": "Optical amplifier", "uses": "Fiber optic communications, lasers"},
+      {"name": "Erbium Nitrate", "formula": "Er(NO3)3", "description": "Pink solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Tm",
+    "compounds": [
+      {"name": "Thulium Oxide", "formula": "Tm2O3", "description": "White solid", "uses": "Lasers, X-ray sources, ceramics"},
+      {"name": "Thulium Chloride", "formula": "TmCl3", "description": "White solid", "uses": "Lasers, chemical synthesis, research"},
+      {"name": "Thulium Doped Lasers", "formula": "Tm:YAG", "description": "Laser medium", "uses": "Medical lasers, industrial applications"},
+      {"name": "Thulium Nitrate", "formula": "Tm(NO3)3", "description": "White solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Yb",
+    "compounds": [
+      {"name": "Ytterbium Oxide", "formula": "Yb2O3", "description": "White solid", "uses": "Lasers, catalysts, stainless steel"},
+      {"name": "Ytterbium Chloride", "formula": "YbCl3", "description": "White solid", "uses": "Lasers, chemical synthesis, research"},
+      {"name": "Ytterbium Doped Lasers", "formula": "Yb:YAG", "description": "Laser medium", "uses": "High-power lasers, industrial applications"},
+      {"name": "Ytterbium Nitrate", "formula": "Yb(NO3)3", "description": "White solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Lu",
+    "compounds": [
+      {"name": "Lutetium Oxide", "formula": "Lu2O3", "description": "White solid", "uses": "Catalysts, ceramics, lasers"},
+      {"name": "Lutetium Chloride", "formula": "LuCl3", "description": "White solid", "uses": "Catalysts, chemical synthesis, research"},
+      {"name": "Lutetium Aluminum Garnet", "formula": "Lu3Al5O12", "description": "Synthetic gemstone", "uses": "Lasers, optical materials"},
+      {"name": "Lutetium Nitrate", "formula": "Lu(NO3)3", "description": "White solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Hf",
+    "compounds": [
+      {"name": "Hafnium Dioxide", "formula": "HfO2", "description": "White solid", "uses": "Semiconductor manufacturing, optical coatings, ceramics"},
+      {"name": "Hafnium Tetrachloride", "formula": "HfCl4", "description": "White solid", "uses": "Chemical synthesis, catalysts, nuclear industry"},
+      {"name": "Hafnium Carbide", "formula": "HfC", "description": "Extremely hard material", "uses": "Cutting tools, rocket nozzles, aerospace"},
+      {"name": "Hafnium Nitride", "formula": "HfN", "description": "Hard material", "uses": "Cutting tools, coatings, electronics"}
+    ]
+  },
+  {
+    "element": "Ta",
+    "compounds": [
+      {"name": "Tantalum Pentoxide", "formula": "Ta2O5", "description": "White solid", "uses": "Capacitors, optical coatings, ceramics"},
+      {"name": "Tantalum Carbide", "formula": "TaC", "description": "Extremely hard material", "uses": "Cutting tools, rocket nozzles, aerospace"},
+      {"name": "Tantalum Chloride", "formula": "TaCl5", "description": "Yellow solid", "uses": "Chemical synthesis, catalysts"},
+      {"name": "Potassium Tantalum Fluoride", "formula": "K2TaF7", "description": "White solid", "uses": "Chemical synthesis, catalysts"}
+    ]
+  },
+  {
+    "element": "W",
+    "compounds": [
+      {"name": "Tungsten Carbide", "formula": "WC", "description": "Extremely hard material", "uses": "Cutting tools, drilling, mining equipment"},
+      {"name": "Tungsten Hexafluoride", "formula": "WF6", "description": "Colorless gas", "uses": "Semiconductor manufacturing, chemical vapor deposition"},
+      {"name": "Tungsten Oxide", "formula": "WO3", "description": "Yellow solid", "uses": "Catalysts, pigments, smart windows"},
+      {"name": "Ammonium Paratungstate", "formula": "(NH4)10[H2W12O42]", "description": "White solid", "uses": "Tungsten production, catalysts"}
+    ]
+  },
+  {
+    "element": "Re",
+    "compounds": [
+      {"name": "Rhenium Heptoxide", "formula": "Re2O7", "description": "Yellow solid", "uses": "Catalysts, chemical synthesis"},
+      {"name": "Ammonium Perrhenate", "formula": "NH4ReO4", "description": "White solid", "uses": "Catalysts, chemical research"},
+      {"name": "Rhenium Carbonyl", "formula": "Re2(CO)10", "description": "Organometallic compound", "uses": "Catalyst preparation, chemical research"},
+      {"name": "Rhenium Chloride", "formula": "ReCl5", "description": "Red solid", "uses": "Catalysts, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "Os",
+    "compounds": [
+      {"name": "Osmium Tetroxide", "formula": "OsO4", "description": "Highly toxic solid", "uses": "Biological staining, chemical synthesis"},
+      {"name": "Osmium Chloride", "formula": "OsCl3", "description": "Dark solid", "uses": "Catalysts, chemical synthesis"},
+      {"name": "Osmium Carbonyl", "formula": "Os3(CO)12", "description": "Organometallic compound", "uses": "Catalyst preparation, chemical research"},
+      {"name": "Osmium Nitrate", "formula": "Os(NO3)3", "description": "Yellow solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Ir",
+    "compounds": [
+      {"name": "Iridium Chloride", "formula": "IrCl3", "description": "Dark solid", "uses": "Catalysts, electroplating, chemical synthesis"},
+      {"name": "Iridium Carbonyl", "formula": "Ir4(CO)12", "description": "Organometallic compound", "uses": "Catalyst preparation, chemical research"},
+      {"name": "Iridium Oxide", "formula": "IrO2", "description": "Black solid", "uses": "Electrodes, catalysts, chlorine production"},
+      {"name": "Iridium Nitrate", "formula": "Ir(NO3)3", "description": "Yellow solid", "uses": "Catalysts, chemical research"}
+    ]
+  },
+  {
+    "element": "Pt",
+    "compounds": [
+      {"name": "Platinum(IV) Chloride", "formula": "PtCl4", "description": "Red solid", "uses": "Catalysts, electroplating, chemical synthesis"},
+      {"name": "Platinum(II) Chloride", "formula": "PtCl2", "description": "Green solid", "uses": "Catalysts, electroplating, photography"},
+      {"name": "Platinum Carbonyl", "formula": "Pt(CO)4", "description": "Organometallic compound", "uses": "Catalyst preparation, chemical research"},
+      {"name": "Hexachloroplatinate", "formula": "[PtCl6]2-", "description": "Anion", "uses": "Catalysts, electroplating, medicine"}
+    ]
+  },
+  {
+    "element": "Au",
+    "compounds": [
+      {"name": "Gold Chloride", "formula": "AuCl3", "description": "Red solid", "uses": "Photography, medicine, chemical synthesis"},
+      {"name": "Gold Cyanide", "formula": "Au(CN)2-", "description": "Anion", "uses": "Gold extraction, electroplating, jewelry"},
+      {"name": "Gold Sulfide", "formula": "Au2S", "description": "Black solid", "uses": "Photography, electronics, jewelry"},
+      {"name": "Chloroauric Acid", "formula": "HAuCl4", "description": "Yellow solid", "uses": "Gold refining, medicine, photography"}
+    ]
+  },
+  {
+    "element": "Hg",
+    "compounds": [
+      {"name": "Mercury(II) Chloride", "formula": "HgCl2", "description": "White solid", "uses": "Medicine, preservatives, disinfectants"},
+      {"name": "Mercury(II) Oxide", "formula": "HgO", "description": "Red solid", "uses": "Batteries, catalysts, pigments"},
+      {"name": "Mercury Sulfide", "formula": "HgS", "description": "Red solid", "uses": "Pigments, traditional medicine, electronics"},
+      {"name": "Mercury Fulminate", "formula": "Hg(CNO)2", "description": "Explosive compound", "uses": "Primers, detonators, explosives"}
+    ]
+  },
+  {
+    "element": "Tl",
+    "compounds": [
+      {"name": "Thallium(I) Chloride", "formula": "TlCl", "description": "White solid", "uses": "Optical materials, chemical research"},
+      {"name": "Thallium(I) Sulfate", "formula": "Tl2SO4", "description": "White solid", "uses": "Chemical research, rat poison"},
+      {"name": "Thallium(I) Oxide", "formula": "Tl2O", "description": "Black solid", "uses": "Chemical research, photoconductors"},
+      {"name": "Thallium Bromide", "formula": "TlBr", "description": "White solid", "uses": "Infrared detectors, optical materials"}
+    ]
+  },
+  {
+    "element": "Pb",
+    "compounds": [
+      {"name": "Lead(II) Nitrate", "formula": "Pb(NO3)2", "description": "White solid", "uses": "Matches, explosives, pigments"},
+      {"name": "Lead(II) Acetate", "formula": "Pb(CH3COO)2", "description": "White solid", "uses": "Hair dyes, varnishes, medicine"},
+      {"name": "Lead(IV) Oxide", "formula": "PbO2", "description": "Brown solid", "uses": "Batteries, electrodes, oxidizing agent"},
+      {"name": "Lead Sulfide", "formula": "PbS", "description": "Black solid", "uses": "Infrared detectors, semiconductors, pigments"}
+    ]
+  },
+  {
+    "element": "Bi",
+    "compounds": [
+      {"name": "Bismuth Subcarbonate", "formula": "Bi2(CO3)3", "description": "White solid", "uses": "Medicine, cosmetics, pigments"},
+      {"name": "Bismuth Subnitrate", "formula": "Bi5O(OH)9(NO3)4", "description": "White solid", "uses": "Medicine, cosmetics, pearlescent pigments"},
+      {"name": "Bismuth Telluride", "formula": "Bi2Te3", "description": "Gray solid", "uses": "Thermoelectric materials, topological insulators"},
+      {"name": "Bismuth Oxide", "formula": "Bi2O3", "description": "Yellow solid", "uses": "Cosmetics, pigments, catalysts"}
+    ]
+  },
+  {
+    "element": "Po",
+    "compounds": [
+      {"name": "Polonium Dioxide", "formula": "PoO2", "description": "Radioactive solid", "uses": "Heat sources, static eliminators"},
+      {"name": "Polonium Chloride", "formula": "PoCl2", "description": "Radioactive solid", "uses": "Heat sources, research"},
+      {"name": "Polonium Hydride", "formula": "PoH2", "description": "Radioactive gas", "uses": "Research, tracer studies"}
+    ]
+  },
+  {
+    "element": "At",
+    "compounds": [
+      {"name": "Astatine Hydride", "formula": "AtH", "description": "Radioactive gas", "uses": "Medical research, tracer studies"},
+      {"name": "Astatine Fluoride", "formula": "AtF", "description": "Radioactive compound", "uses": "Medical research, nuclear medicine"}
+    ]
+  },
+  {
+    "element": "Rn",
+    "compounds": [
+      {"name": "Radon Fluoride", "formula": "RnF2", "description": "Radioactive compound", "uses": "Chemical research, tracer studies"},
+      {"name": "Radon Hydride", "formula": "RnH2", "description": "Radioactive gas", "uses": "Chemical research, tracer studies"}
+    ]
+  },
+  {
+    "element": "Fr",
+    "compounds": [
+      {"name": "Francium Chloride", "formula": "FrCl", "description": "Radioactive solid", "uses": "Chemical research, tracer studies"},
+      {"name": "Francium Hydroxide", "formula": "FrOH", "description": "Radioactive solid", "uses": "Chemical research, tracer studies"}
+    ]
+  },
+  {
+    "element": "Ra",
+    "compounds": [
+      {"name": "Radium Chloride", "formula": "RaCl2", "description": "White solid", "uses": "Cancer treatment, luminous paint, research"},
+      {"name": "Radium Bromide", "formula": "RaBr2", "description": "White solid", "uses": "Medical treatments, luminous compounds"},
+      {"name": "Radium Sulfate", "formula": "RaSO4", "description": "White solid", "uses": "Medical treatments, research"}
+    ]
+  },
+  {
+    "element": "Ac",
+    "compounds": [
+      {"name": "Actinium Oxide", "formula": "Ac2O3", "description": "White solid", "uses": "Research, neutron sources"},
+      {"name": "Actinium Chloride", "formula": "AcCl3", "description": "White solid", "uses": "Research, neutron sources"},
+      {"name": "Actinium Nitrate", "formula": "Ac(NO3)3", "description": "White solid", "uses": "Research, neutron sources"}
+    ]
+  },
+  {
+    "element": "Th",
+    "compounds": [
+      {"name": "Thorium Dioxide", "formula": "ThO2", "description": "White solid", "uses": "Nuclear fuel, ceramics, gas mantles"},
+      {"name": "Thorium Nitrate", "formula": "Th(NO3)4", "description": "White solid", "uses": "Nuclear fuel, chemical research"},
+      {"name": "Thorium Chloride", "formula": "ThCl4", "description": "White solid", "uses": "Nuclear fuel, chemical research"},
+      {"name": "Thorium Carbide", "formula": "ThC", "description": "Gray solid", "uses": "Nuclear fuel, high-temperature applications"}
+    ]
+  },
+  {
+    "element": "Pa",
+    "compounds": [
+      {"name": "Protactinium Oxide", "formula": "Pa2O5", "description": "White solid", "uses": "Nuclear research, chemical synthesis"},
+      {"name": "Protactinium Chloride", "formula": "PaCl5", "description": "White solid", "uses": "Nuclear research, chemical synthesis"},
+      {"name": "Protactinium Fluoride", "formula": "PaF5", "description": "White solid", "uses": "Nuclear research, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "U",
+    "compounds": [
+      {"name": "Uranium Dioxide", "formula": "UO2", "description": "Black solid", "uses": "Nuclear fuel, ceramics, glass coloring"},
+      {"name": "Uranium Hexafluoride", "formula": "UF6", "description": "White solid", "uses": "Nuclear fuel enrichment, uranium processing"},
+      {"name": "Uranium Nitrate", "formula": "UO2(NO3)2", "description": "Yellow solid", "uses": "Nuclear fuel, photography, ceramics"},
+      {"name": "Uranium Tetrachloride", "formula": "UCl4", "description": "Green solid", "uses": "Nuclear fuel, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "Np",
+    "compounds": [
+      {"name": "Neptunium Dioxide", "formula": "NpO2", "description": "Brown solid", "uses": "Nuclear fuel, research"},
+      {"name": "Neptunium Nitrate", "formula": "NpO2(NO3)2", "description": "Green solid", "uses": "Nuclear research, chemical synthesis"},
+      {"name": "Neptunium Chloride", "formula": "NpCl4", "description": "Green solid", "uses": "Nuclear research, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "Pu",
+    "compounds": [
+      {"name": "Plutonium Dioxide", "formula": "PuO2", "description": "Brown solid", "uses": "Nuclear weapons, nuclear fuel, RTGs"},
+      {"name": "Plutonium Nitrate", "formula": "Pu(NO3)4", "description": "Green solid", "uses": "Nuclear research, chemical synthesis"},
+      {"name": "Plutonium Chloride", "formula": "PuCl3", "description": "Green solid", "uses": "Nuclear research, chemical synthesis"}
+    ]
+  },
+  {
+    "element": "Am",
+    "compounds": [
+      {"name": "Americium Dioxide", "formula": "AmO2", "description": "Black solid", "uses": "Smoke detectors, neutron sources"},
+      {"name": "Americium Oxide", "formula": "Am2O3", "description": "Brown solid", "uses": "Smoke detectors, neutron sources"},
+      {"name": "Americium Chloride", "formula": "AmCl3", "description": "Pink solid", "uses": "Research, neutron sources"}
+    ]
+  },
+  {
+    "element": "Cm",
+    "compounds": [
+      {"name": "Curium Dioxide", "formula": "CmO2", "description": "Brown solid", "uses": "Research, neutron sources"},
+      {"name": "Curium Oxide", "formula": "Cm2O3", "description": "Brown solid", "uses": "Research, neutron sources"},
+      {"name": "Curium Chloride", "formula": "CmCl3", "description": "White solid", "uses": "Research, neutron sources"}
+    ]
+  },
+  {
+    "element": "Bk",
+    "compounds": [
+      {"name": "Berkelium Dioxide", "formula": "BkO2", "description": "Brown solid", "uses": "Research, neutron sources"},
+      {"name": "Berkelium Oxide", "formula": "Bk2O3", "description": "Brown solid", "uses": "Research, neutron sources"},
+      {"name": "Berkelium Chloride", "formula": "BkCl3", "description": "Yellow solid", "uses": "Research, neutron sources"}
+    ]
+  },
+  {
+    "element": "Cf",
+    "compounds": [
+      {"name": "Californium Oxide", "formula": "Cf2O3", "description": "Brown solid", "uses": "Research, neutron sources"},
+      {"name": "Californium Chloride", "formula": "CfCl3", "description": "Green solid", "uses": "Research, neutron sources"},
+      {"name": "Californium-252", "formula": "252Cf", "description": "Radioactive isotope", "uses": "Neutron sources, cancer treatment"}
+    ]
+  },
+  {
+    "element": "Es",
+    "compounds": [
+      {"name": "Einsteinium Oxide", "formula": "Es2O3", "description": "Brown solid", "uses": "Research, neutron sources"},
+      {"name": "Einsteinium Chloride", "formula": "EsCl3", "description": "Pink solid", "uses": "Research, neutron sources"}
+    ]
+  },
+  {
+    "element": "Fm",
+    "compounds": [
+      {"name": "Fermium Oxide", "formula": "Fm2O3", "description": "Brown solid", "uses": "Research, neutron sources"},
+      {"name": "Fermium Chloride", "formula": "FmCl3", "description": "Pink solid", "uses": "Research, neutron sources"}
+    ]
+  },
+  {
+    "element": "Md",
+    "compounds": [
+      {"name": "Mendelevium Oxide", "formula": "Md2O3", "description": "Brown solid", "uses": "Research, neutron sources"},
+      {"name": "Mendelevium Chloride", "formula": "MdCl3", "description": "Pink solid", "uses": "Research, neutron sources"}
+    ]
+  },
+  {
+    "element": "No",
+    "compounds": [
+      {"name": "Nobelium Oxide", "formula": "No2O3", "description": "Brown solid", "uses": "Research, neutron sources"},
+      {"name": "Nobelium Chloride", "formula": "NoCl3", "description": "Pink solid", "uses": "Research, neutron sources"}
+    ]
+  },
+  {
+    "element": "Lr",
+    "compounds": [
+      {"name": "Lawrencium Chloride", "formula": "LrCl3", "description": "Pink solid", "uses": "Research, neutron sources"}
+    ]
+  },
+  {
+    "element": "Rf",
+    "compounds": [
+      {"name": "Rutherfordium Tetrachloride", "formula": "RfCl4", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Db",
+    "compounds": [
+      {"name": "Dubnium Pentachloride", "formula": "DbCl5", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Sg",
+    "compounds": [
+      {"name": "Seaborgium Hexafluoride", "formula": "SgF6", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Bh",
+    "compounds": [
+      {"name": "Bohrium Heptoxide", "formula": "Bh2O7", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Hs",
+    "compounds": [
+      {"name": "Hassium Tetroxide", "formula": "HsO4", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Mt",
+    "compounds": [
+      {"name": "Meitnerium Hexafluoride", "formula": "MtF6", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Ds",
+    "compounds": [
+      {"name": "Darmstadtium Tetrachloride", "formula": "DsCl4", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Rg",
+    "compounds": [
+      {"name": "Roentgenium Hexafluoride", "formula": "RgF6", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Cn",
+    "compounds": [
+      {"name": "Copernicium Dioxide", "formula": "CnO2", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Nh",
+    "compounds": [
+      {"name": "Nihonium Chloride", "formula": "NhCl3", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Fl",
+    "compounds": [
+      {"name": "Flerovium Dioxide", "formula": "FlO2", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Mc",
+    "compounds": [
+      {"name": "Moscovium Chloride", "formula": "McCl3", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Lv",
+    "compounds": [
+      {"name": "Livermorium Dioxide", "formula": "LvO2", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Ts",
+    "compounds": [
+      {"name": "Tennessine Fluoride", "formula": "TsF", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  },
+  {
+    "element": "Og",
+    "compounds": [
+      {"name": "Oganesson Difluoride", "formula": "OgF2", "description": "Hypothetical compound", "uses": "Research, chemical studies"}
+    ]
+  }
+]
