@@ -796,17 +796,17 @@ const App: React.FC = () => {
       </div>
 
       {/* Main Content */}
-      <main className="max-w-full mx-auto px-2 sm:px-4 lg:px-6 py-2 lg:py-4">
+      <main className="max-w-full mx-auto px-2 sm:px-4 lg:px-6 py-2 lg:py-4 min-h-[calc(100vh-80px)]">
         <motion.div
           key={currentView}
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.3 }}
-          className="w-full"
+          className="w-full h-full"
         >
-          <div className="flex-1 w-full min-h-screen">
+          <div className="flex-1 w-full h-full overflow-auto">
             {currentView === 'table' && (
-              <div className="space-y-6">
+              <div className="space-y-6 h-full min-h-[500px]">
                 <PeriodicTable
                   elements={filteredElements}
                   onElementClick={setSelectedElement}

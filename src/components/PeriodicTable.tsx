@@ -89,8 +89,8 @@ const PeriodicTable: React.FC<PeriodicTableProps> = ({
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.6, delay: 0.2 }}
       >
-        <div className="periodic-grid min-w-[600px] lg:min-w-[800px] relative">
-          <div className="absolute inset-0 bg-gradient-to-br from-blue-50/20 to-purple-50/20 dark:from-blue-900/10 dark:to-purple-900/10 pointer-events-none rounded-xl"></div>
+        <div className="periodic-grid">
+          <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-purple-50 via-purple-50 dark:from-blue-900/10 via-gray-800 to-purple-900/10 pointer-events-none rounded-xl"></div>
           {tableLayout.map((row, rowIndex) => (
             <React.Fragment key={rowIndex}>
               {row.map((element, colIndex) => {

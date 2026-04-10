@@ -67,6 +67,9 @@
     display: grid;
     grid-template-columns: repeat(18, minmax(0, 1fr));
     gap: 2px;
+    background: linear-gradient(to bottom right, rgba(255, 255, 255, 0.1), rgba(139, 92, 246, 0.05));
+    border-radius: 0.5rem;
+    padding: 1rem;
   }
   
   .element-transition {
@@ -102,20 +105,90 @@
   
   /* Ensure all sections are visible */
   main {
-    min-height: calc(100vh - 200px);
+    min-height: calc(100vh - 80px);
     width: 100%;
+    overflow: visible;
+  }
+  
+  /* Laptop specific fixes */
+  @media (min-width: 1024px) and (max-width: 1440px) {
+    main {
+      min-height: calc(100vh - 60px);
+      padding: 1rem;
+    }
+    
+    .flex-1 {
+      min-height: calc(100vh - 80px);
+    }
   }
   
   /* Responsive fixes */
+  @media (max-width: 1024px) {
+    main {
+      min-height: calc(100vh - 100px);
+    }
+  }
+  
   @media (max-width: 768px) {
     main {
-      min-height: calc(100vh - 150px);
+      min-height: calc(100vh - 80px);
     }
   }
   
   @media (max-width: 480px) {
     main {
+      min-height: calc(100vh - 60px);
+    }
+  }
+  
+  /* Section visibility fixes */
+  .space-y-6 > * {
+    min-height: 200px;
+  }
+  
+  .overflow-auto {
+    overflow: auto;
+  }
+  
+  .overflow-visible {
+    overflow: visible;
+  }
+  
+  /* Size management */
+  .min-h-[500px] {
+    min-height: 500px;
+  }
+  
+  .min-h-[300px] {
+    min-height: 300px;
+  }
+  
+  /* Laptop layout optimizations */
+  @media (min-width: 1024px) {
+    .max-w-4xl {
+      max-width: 90%;
+    }
+  }
+  
+  /* Consistent sizing */
+  .h-full {
+    height: 100%;
+  }
+  
+  .w-full {
+    width: 100%;
+  }
+  
+  /* Responsive height management */
+  @media (max-width: 1440px) {
+    main {
       min-height: calc(100vh - 120px);
+    }
+  }
+  
+  @media (max-width: 1200px) {
+    main {
+      min-height: calc(100vh - 140px);
     }
   }
 }
