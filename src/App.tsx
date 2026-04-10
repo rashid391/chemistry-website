@@ -18,6 +18,11 @@ import Compare from './components/Compare';
 import Quiz from './components/Quiz';
 import TrendsGraph from './components/TrendsGraph';
 import ChemistryAssistant from './components/ChemistryAssistant';
+import TermsAndConditions from './components/TermsAndConditions';
+import PrivacyPolicy from './components/PrivacyPolicy';
+import ShippingPolicy from './components/ShippingPolicy';
+import ContactUs from './components/ContactUs';
+import CancellationAndRefunds from './components/CancellationAndRefunds';
 import EnhancedReactionSimulator from './components/EnhancedReactionSimulator';
 import Advanced3DMolecule from './components/Advanced3DMolecule';
 import ElectronConfigurationVisualizer from './components/ElectronConfigurationVisualizer';
@@ -38,7 +43,7 @@ import { Element } from './types/element';
 import elementsData from './data/elements.json';
 import GamificationService from './services/gamificationService';
 
-type View = 'table' | 'compare' | 'quiz' | 'trends' | 'learning' | 'assistant' | 'reaction' | 'advanced3d' | 'electron' | 'community' | 'atom3d' | 'facts' | 'games' | 'auth' | 'profile' | 'calculator' | 'reactions' | 'safety';
+type View = 'table' | 'compare' | 'quiz' | 'trends' | 'assistant' | 'reaction' | 'advanced3d' | 'electron' | 'community' | 'atom3d' | 'games' | 'calculator' | 'reactions' | 'safety' | 'profile' | 'auth' | 'terms' | 'privacy' | 'shipping' | 'contact' | 'cancellation' | 'facts';
 
 interface AppUser {
   uid: string;
@@ -758,6 +763,49 @@ const App: React.FC = () => {
                 <span className="hidden sm:inline">Help</span>
               </button>
 
+              {/* Legal Pages Dropdown */}
+              <div className="relative group">
+                <button
+                  className="flex items-center space-x-2 px-3 py-2 bg-gray-200 hover:bg-gray-300 dark:bg-gray-700 dark:hover:bg-gray-600 rounded-lg font-medium transition-colors"
+                  title="Legal Pages"
+                >
+                  <Shield className="w-4 h-4" />
+                  <span className="hidden sm:inline">Legal</span>
+                </button>
+                <div className="absolute right-0 mt-2 w-48 bg-white dark:bg-gray-800 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                  <button
+                    onClick={() => setCurrentView('terms')}
+                    className="block w-full text-left px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
+                  >
+                    Terms & Conditions
+                  </button>
+                  <button
+                    onClick={() => setCurrentView('privacy')}
+                    className="block w-full text-left px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
+                  >
+                    Privacy Policy
+                  </button>
+                  <button
+                    onClick={() => setCurrentView('shipping')}
+                    className="block w-full text-left px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
+                  >
+                    Shipping Policy
+                  </button>
+                  <button
+                    onClick={() => setCurrentView('contact')}
+                    className="block w-full text-left px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
+                  >
+                    Contact Us
+                  </button>
+                  <button
+                    onClick={() => setCurrentView('cancellation')}
+                    className="block w-full text-left px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
+                  >
+                    Cancellation & Refunds
+                  </button>
+                </div>
+              </div>
+
               {/* Gamification Widget */}
               <GamificationWidget onClick={() => setIsGamificationPanelOpen(true)} />
 
@@ -920,6 +968,21 @@ const App: React.FC = () => {
             )}
             {currentView === 'atom3d' && (
               <Atom3DModel />
+            )}
+            {currentView === 'terms' && (
+              <TermsAndConditions onBack={() => setCurrentView('table')} />
+            )}
+            {currentView === 'privacy' && (
+              <PrivacyPolicy onBack={() => setCurrentView('table')} />
+            )}
+            {currentView === 'shipping' && (
+              <ShippingPolicy onBack={() => setCurrentView('table')} />
+            )}
+            {currentView === 'contact' && (
+              <ContactUs onBack={() => setCurrentView('table')} />
+            )}
+            {currentView === 'cancellation' && (
+              <CancellationAndRefunds onBack={() => setCurrentView('table')} />
             )}
             {currentView === 'facts' && (
               <DidYouKnowFacts />
