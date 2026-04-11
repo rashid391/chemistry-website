@@ -77,50 +77,51 @@ const PremiumSubscription: React.FC<PremiumSubscriptionProps> = ({ isOpen, onClo
         handler: async function (response) {
           alert("Payment Successful!");
           
-          // Backend payment verification
-          const verified = await fetch('/api/verify-payment', {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-            },
-            body: JSON.stringify({ paymentId: response.razorpay_payment_id }),
-          }).then(res => res.json()).then(result => result.verified);
-          
-          if (verified) {
-            // Calculate expiry date
-            const expiryDate = new Date();
-            expiryDate.setMonth(expiryDate.getMonth() + (selectedPlan === 'monthly' ? 1 : 12));
-            
-            // Save premium status to Firebase Firestore
-            try {
-              await setDoc(doc(db, "users", auth.currentUser?.uid || "anonymous"), {
-                premium: true,
-                subscriptionDate: new Date().toISOString(),
-                expiryDate: expiryDate.toISOString(),
+          // Send payment_id to backend for verification
+          try {
+            const verifyResponse = await fetch('/api/verify-payment', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+              },
+              body: JSON.stringify({
                 paymentId: response.razorpay_payment_id,
-                plan: selectedPlan,
-                autoRenewal: true,
-                renewalDate: expiryDate.toISOString(),
-                verified: true
-              }, { merge: true });
+                userId: auth.currentUser?.uid || "anonymous",
+                plan: selectedPlan
+              }),
+            });
+
+            const result = await verifyResponse.json();
+
+            if (result.verified && result.premium) {
+              console.log("Payment verified by backend, premium status updated");
               
-              console.log("✅ Payment verified and saved to database");
-            } catch (error) {
-              console.error("Error saving premium status:", error);
+              // Update local premium status immediately
+              if (typeof window !== 'undefined') {
+                localStorage.setItem('periodicTablePremium', JSON.stringify({
+                  premium: true,
+                  expiryDate: result.expiryDate,
+                  paymentVerified: true,
+                  plan: selectedPlan
+                }));
+              }
+
+              setPaymentStep('success');
+              setTimeout(() => {
+                onSubscribe(selectedPlan);
+                onClose();
+                resetForm();
+              }, 2000);
+            } else {
+              console.error("Payment verification failed:", result.error);
+              setPaymentStep('error');
+              setErrorMessage('Payment verification failed. Please contact support.');
             }
-          } else {
-            console.error("❌ Payment verification failed");
+          } catch (error) {
+            console.error("Backend verification error:", error);
             setPaymentStep('error');
-            setErrorMessage('Payment verification failed. Please contact support.');
-            return;
+            setErrorMessage('Payment verification failed. Please try again.');
           }
-          
-          setPaymentStep('success');
-          setTimeout(() => {
-            onSubscribe(selectedPlan);
-            onClose();
-            resetForm();
-          }, 2000);
         },
         modal: {
           ondismiss: function () {
@@ -158,24 +159,51 @@ const PremiumSubscription: React.FC<PremiumSubscriptionProps> = ({ isOpen, onClo
       handler: async function (response) {
         alert("Payment Successful!");
         
-        // Save premium status to Firebase Firestore
+        // Send payment_id to backend for verification
         try {
-          await setDoc(doc(db, "users", auth.currentUser?.uid || "anonymous"), {
-            premium: true,
-            subscriptionDate: new Date().toISOString(),
-            paymentId: response.razorpay_payment_id,
-            plan: selectedPlan
-          }, { merge: true });
+          const verifyResponse = await fetch('/api/verify-payment', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              paymentId: response.razorpay_payment_id,
+              userId: auth.currentUser?.uid || "anonymous",
+              plan: selectedPlan
+            }),
+          });
+
+          const result = await verifyResponse.json();
+
+          if (result.verified && result.premium) {
+            console.log("Payment verified by backend, premium status updated");
+            
+            // Update local premium status immediately
+            if (typeof window !== 'undefined') {
+              localStorage.setItem('periodicTablePremium', JSON.stringify({
+                premium: true,
+                expiryDate: result.expiryDate,
+                paymentVerified: true,
+                plan: selectedPlan
+              }));
+            }
+
+            setPaymentStep('success');
+            setTimeout(() => {
+              onSubscribe(selectedPlan);
+              onClose();
+              resetForm();
+            }, 2000);
+          } else {
+            console.error("Payment verification failed:", result.error);
+            setPaymentStep('error');
+            setErrorMessage('Payment verification failed. Please contact support.');
+          }
         } catch (error) {
-          console.error("Error saving premium status:", error);
+          console.error("Backend verification error:", error);
+          setPaymentStep('error');
+          setErrorMessage('Payment verification failed. Please try again.');
         }
-        
-        setPaymentStep('success');
-        setTimeout(() => {
-          onSubscribe(selectedPlan);
-          onClose();
-          resetForm();
-        }, 2000);
       }
     };
 
