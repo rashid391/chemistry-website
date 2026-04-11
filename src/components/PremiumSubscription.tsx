@@ -69,7 +69,7 @@ const PremiumSubscription: React.FC<PremiumSubscriptionProps> = ({ isOpen, onClo
 
       // Create Razorpay order options with user's configuration
       const options = {
-        key: "rzp_live_Sc81jOXJ24icHC",
+        key: process.env.REACT_APP_RAZORPAY_KEY_ID || "rzp_live_Sc81jOXJ24icHC",
         amount: 4900, // 49 rupees in paise
         currency: "INR",
         name: "Chemistry App",
@@ -151,7 +151,7 @@ const PremiumSubscription: React.FC<PremiumSubscriptionProps> = ({ isOpen, onClo
 
   const pay = () => {
     const options = {
-      key: "rzp_live_Sc81jOXJ24icHC",
+      key: process.env.REACT_APP_RAZORPAY_KEY_ID || "rzp_live_Sc81jOXJ24icHC",
       amount: 4900, // 49 rupees in paise
       currency: "INR",
       name: "Chemistry App",

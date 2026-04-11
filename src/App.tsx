@@ -345,7 +345,7 @@ const App: React.FC = () => {
     try {
       // Create new Razorpay order for renewal
       const options = {
-        key: "rzp_live_Sc81jOXJ24icHC",
+        key: process.env.REACT_APP_RAZORPAY_KEY_ID || "rzp_live_Sc81jOXJ24icHC",
         amount: plan === 'monthly' ? 4900 : 3900,
         currency: "INR",
         name: "Chemistry App",

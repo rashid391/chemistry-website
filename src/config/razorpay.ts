@@ -1,10 +1,10 @@
 // Razorpay Live Configuration
 export const RAZORPAY_CONFIG = {
-  // Live Key ID
-  keyId: 'rzp_live_Sc81jOXJ24icHC',
+  // Live Key ID (from environment variable)
+  keyId: process.env.REACT_APP_RAZORPAY_KEY_ID || 'rzp_live_Sc81jOXJ24icHC',
   
-  // Live Secret Key (for backend only)
-  secretKey: 'A6hT4z3EnRC4dbQqWbHAYCW3',
+  // Live Secret Key (for backend only - NEVER expose in frontend)
+  secretKey: process.env.RAZORPAY_KEY_SECRET || 'A6hT4z3EnRC4dbQqWbHAYCW3', // Backend only
   
   // Payment Configuration
   currency: 'INR',

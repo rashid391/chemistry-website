@@ -3,10 +3,10 @@ const Razorpay = require('razorpay');
 const { doc, setDoc, getDoc } = require('firebase/firestore');
 const { db } = require('../firebase');
 
-// Initialize Razorpay with live credentials
+// Initialize Razorpay with live credentials (from environment variables)
 const razorpay = new Razorpay({
-  key_id: 'rzp_live_Sc81jOXJ24icHC',
-  key_secret: 'A6hT4z3EnRC4dbQqWbHAYCW3'
+  key_id: process.env.RAZORPAY_KEY_ID || 'rzp_live_Sc81jOXJ24icHC',
+  key_secret: process.env.RAZORPAY_KEY_SECRET || 'A6hT4z3EnRC4dbQqWbHAYCW3'
 });
 
 // Payment verification endpoint
